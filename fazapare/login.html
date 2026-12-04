@@ -30,3 +30,65 @@
       </ul>
     </nav>
   </header>
+
+    <main>
+    <section class="auth-wrap">
+      <div class="auth-image" style="background-image:url('photo-1511795409834-ef04bbd61622.jpg')"></div>
+      <div class="auth-panel">
+        <a class="back-link" href="index.html">← Kthehu ne balline</a>
+        <p class="eyebrow">MIRE SE U KTHEVE</p>
+        <h1>Kycu ne <em>llogarine tende.</em></h1>
+        <p class="muted">Menaxho kerkesat dhe planet per eventet e tua.</p>
+        <form class="auth-form" id="loginForm" onsubmit="return dergoFormen(event, 'loginMessage', 'Forma u validua me sukses.')">
+          <label>Email<input type="email" name="email" placeholder="ubt@uni.net" required></label>
+          <label>Fjalekalimi
+            <div class="password-wrap">
+              <input type="password" id="loginPassword" name="password" placeholder="Shkruaj fjalekalimin" required>
+              <button type="button" class="toggle-password" onclick="shfaqFjalekalimin('loginPassword', this)">Shfaq</button>
+            </div>
+          </label>
+          <div class="form-between">
+            <label class="check-label"><input type="checkbox" name="remember"> Me mbaj mend</label>
+            <a href="#">Ke harruar fjalekalimin?</a>
+          </div>
+          <button class="btn btn-dark full-btn" type="submit">Kycu</button>
+          <p class="form-feedback" id="loginMessage"></p>
+        </form>
+        <p class="auth-switch">Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark">T</span>
+          <span>Taste <i>&</i> Treat<small>Sister's delights</small></span>
+        </a>
+        <p>Shije, kujdes dhe momente qe mbahen mend.</p>
+      </div>
+      <div>
+        <h4>Faqet</h4>
+        <a href="about.html">Rreth nesh</a>
+        <a href="food.html">Catering</a>
+        <a href="cakes.html">Torta & embelsira</a>
+        <a href="drinks.html">Pije</a>
+      </div>
+      <div>
+        <h4>Kontakti</h4>
+        <p>Prishtine, Kosove</p>
+        <a href="tel:+38345419135">+383 45 419 135</a>
+        <a href="mailto:UBT@tasteandtreat.test">UBT@tasteandtreat.test</a>
+      </div>
+      <div>
+        <h4>Porosi</h4>
+        <p>Na trego per eventin tend.</p>
+        <a class="footer-link" href="food.html#booking">Kerko oferte →</a>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 Taste & Treat.</div>
+  </footer>
+
+</body>
+</html>
