@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <title>Catering | Taste & Treat</title>
+</head>
+<body>
+<header class="site-header">
+    <div class="topbar">
+      <span>Prishtine, Kosove</span>
+      <span>Momente te bukura, shije edhe me te mira</span>
+      <a href="tel:+38345419135">+383 45 419 135</a>
+    </div>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">T</span>
+        <span>Taste <i>&</i> Treat<small>Sister's Delights</small></span>
+      </a>
+      <button class="menu-toggle" type="button" onclick="ndryshoMenune()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="about.html">Rreth Nesh</a></li>
+        <li><a href="food.html">Catering</a></li>
+        <li><a href="cakes.html">Torta & Embelsira</a></li>
+        <li><a href="drinks.html">Pije</a></li>
+        <li><a class="nav-cta" href="login.html">Kycu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero" style="background-image:url(ushqim.jpg)">
+      <div class="container">
+        <p class="eyebrow light">CATERING PER EVENTE</p>
+        <h1>Tryeza qe mbledhin <em>te gjithe bashke.</em></h1>
+        <p>Menu per festa familjare, fejesa, ditelindje dhe evente biznesi.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">MENUJA JONE</p>
+          <h2>Ide per <em>tryezen tende</em></h2>
+          <p class="muted">Shembuj demonstrues te sherbimeve dhe menusë.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img src="mish i pjekur.avif" alt="Mish Viqi i Pjekur">
+            <div>
+              <span class="eyebrow">MENU TRADICIONALE</span>
+              <h3>Shije shtepie</h3>
+              <p>Mish i pjekur, sallata sezonale, garnitura dhe meze.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="salad.jpg" alt="Sallate e fresket">
+            <div>
+              <span class="eyebrow">MENU E LEHTE</span>
+              <h3>Fresh & colorful</h3>
+              <p>Sallata te fresketa, antipasta dhe kafshata te vogla.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="traditional-food-and.jpg" alt="Ushqim Tradicional">
+            <div>
+              <span class="eyebrow">MENU FESTIVE</span>
+              <h3>Per ahengje</h3>
+              <p>Perzgjedhje pjatash per pritje dhe organizime te vecanta.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section section-pad soft-bg" id="booking">
+      <div class="container booking-grid">
+        <div>
+          <p class="eyebrow">PLANIFIKO EVENTIN</p>
+          <h2>Na trego per <em>diten tende.</em></h2>
+          <p class="muted">Ploteso formen dhe ne do te kemi te dhenat baze per kerkesen tende. Forma eshte demonstrim front-end dhe nuk dergon te dhena ne server.</p>
+          <div class="contact-line">
+            <b>Telefon</b>
+            <a href="tel:+38345419135">+383 45 419 135</a>
+          </div>
+          <div class="contact-line">
+            <b>Lokacioni</b>
+            <span>Prishtine, Kosove</span>
+          </div>
+        </div>
+        <form class="form-card" id="bookingForm" onsubmit="return dergoFormen(event, 'bookingMessage', 'Faleminderit! Kerkesa jote u regjistrua ne kete demonstrim.')">
+          <div class="form-row">
+            <label>Emri dhe mbiemri<input type="text" name="name" placeholder="Shkruaj emrin" required></label>
+            <label>Email<input type="email" name="email" placeholder="email@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Data e eventit<input type="date" name="date" required></label>
+            <label>Numri i mysafireve
+              <select name="guests" required>
+                <option value="">Zgjedh numrin</option>
+                <option>1–30</option>
+                <option>30–60</option>
+                <option>60–100</option>
+                <option>100+</option>
+              </select>
+            </label>
+          </div>
+          <label>Lloji i eventit
+            <select name="event" required>
+              <option value="">Zgjedh eventin</option>
+              <option>Ditëlindje</option>
+              <option>Fejesë</option>
+              <option>Dasmë</option>
+              <option>Event biznesi</option>
+              <option>Feste familjare</option>
+            </select>
+          </label>
+          <label>Detaje shtese
+            <textarea name="message" rows="4" placeholder="Na trego cfare ke ne mendje..."></textarea>
+          </label>
+          <button class="btn btn-dark" type="submit">Dergo kerkesen</button>
+          <p class="form-feedback" id="bookingMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark">T</span>
+          <span>Taste <i>&</i> Treat<small>CATERING & EVENTS</small></span>
+        </a>
+        <p>Shije, kujdes dhe momente qe mbahen mend.</p>
+      </div>
+      <div>
+        <h4>Faqet</h4>
+        <a href="about.html">Rreth nesh</a>
+        <a href="food.html">Catering</a>
+        <a href="cakes.html">Torta & embelsira</a>
+        <a href="drinks.html">Pije</a>
+      </div>
+      <div>
+        <h4>Kontakti</h4>
+        <p>Prishtine, Kosove</p>
+        <a href="tel:+38345419135">+383 45 419 135</a>
+        <a href="mailto:UBT@tasteandtreat.test">UBT@tasteandtreat.test</a>
+      </div>
+      <div>
+        <h4>Porosi</h4>
+        <p>Na trego per eventin tend.</p>
+        <a class="footer-link" href="food.html#booking">Kerko oferte →</a>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 Taste & Treat</div>
+  </footer>
+
+</body>
+</html>
