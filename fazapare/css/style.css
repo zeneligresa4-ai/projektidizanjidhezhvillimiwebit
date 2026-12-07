@@ -358,3 +358,37 @@ a {
     font-family: Georgia, serif;
     font-size: 24px;
 }
+
+.feature-grid img {
+    width: 48%;
+    height: 400px;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.gallery-grid img {
+    width: 23%;
+    height: 210px;
+}
+
+.cta-band {
+    padding: 45px 0;
+    color: white;
+    background-color: #29251f;
+}
+
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-inner h2 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
