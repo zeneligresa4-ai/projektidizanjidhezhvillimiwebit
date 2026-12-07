@@ -271,3 +271,90 @@ a {
 .section-heading.center {
     text-align: center;
 }
+
+.service-grid,
+.menu-grid,
+.product-grid,
+.value-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 22px;
+}
+
+.service-card,
+.menu-card,
+.product-card,
+.value-grid article {
+    display: block;
+    width: 31%;
+    background-color: white;
+}
+
+.service-card img,
+.menu-card img,
+.product-card img {
+    width: 100%;
+    height: 220px;
+}
+
+.service-card > div,
+.menu-card div,
+.product-card div {
+    padding: 18px;
+}
+
+.service-card span {
+    color: #c69b5b;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.service-card h3,
+.menu-card h3,
+.product-card h3,
+.value-grid h3 {
+    margin: 7px 0;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.service-card p,
+.menu-card p,
+.product-card p,
+.value-grid p {
+    color: #77736d;
+    font-size: 13px;
+}
+
+.service-card b {
+    font-size: 11px;
+}
+
+.menu-card .eyebrow {
+    margin: 0;
+    font-size: 10px;
+}
+
+.menu-card h3 {
+    margin-top: 6px;
+}
+
+.product-card h3 {
+    margin: 0 0 5px;
+}
+
+.product-card strong {
+    color: #c69b5b;
+    font-size: 12px;
+}
+
+.value-grid article {
+    padding: 25px;
+}
+
+.value-grid article > span {
+    color: #c69b5b;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
