@@ -446,4 +446,25 @@ a {
     color: #918a80;
     font-size: 10px;
 }
+.page-hero {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background-position: center;
+    background-size: cover;
+}
 
+.page-hero .container {
+    padding: 25px;
+    background-color: rgba(30, 26, 21, 0.6);
+}
+
+.page-hero h1 {
+    font-size: 48px;
+}
+
+.page-hero p:last-child {
+    max-width: 570px;
+    color: #eeeeee;
+}
