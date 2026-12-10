@@ -639,3 +639,177 @@ a {
     font-size: 11px;
     text-align: center;
 }
+
+@media (max-width: 900px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .intro-grid,
+    .feature-grid,
+    .booking-grid {
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 720px) {
+    .container {
+        width: 92%;
+    }
+
+    .topbar span:nth-child(2) {
+        display: none;
+    }
+
+    .navbar {
+        min-height: 75px;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        width: 100%;
+        padding: 12px;
+        background-color: white;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 9px;
+    }
+
+    .nav-links .nav-cta {
+        display: inline-block;
+        margin-top: 7px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .section-pad {
+        padding: 55px 0;
+    }
+
+    .intro-grid,
+    .feature-grid,
+    .booking-grid,
+    .auth-wrap {
+        flex-direction: column;
+    }
+
+    .intro-image,
+    .intro-copy,
+    .feature-grid > div,
+    .booking-grid > div,
+    .form-card,
+    .auth-image,
+    .auth-panel {
+        width: 100%;
+    }
+
+    .intro-image img,
+    .feature-grid img {
+        width: 100%;
+        height: 290px;
+    }
+
+    .service-card,
+    .menu-card,
+    .product-card,
+    .value-grid article {
+        width: 47%;
+    }
+
+    .gallery-grid img {
+        width: 47%;
+        height: 170px;
+    }
+
+    .feature-grid img {
+        width: 100%;
+    }
+
+    .cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .footer-grid {
+        flex-wrap: wrap;
+    }
+
+    .footer-grid > div {
+        width: 45%;
+    }
+
+    .page-hero {
+        min-height: 300px;
+    }
+
+    .page-hero h1 {
+        font-size: 38px;
+    }
+
+    .auth-image {
+        min-height: 250px;
+    }
+
+    .auth-panel {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 450px) {
+    .service-card,
+    .menu-card,
+    .product-card,
+    .value-grid article,
+    .footer-grid > div {
+        width: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .footer-grid {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .intro-copy h2,
+    .section-heading h2,
+    .feature-grid h2,
+    .booking-grid h2 {
+        font-size: 30px;
+    }
+}
