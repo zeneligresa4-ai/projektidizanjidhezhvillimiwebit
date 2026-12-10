@@ -585,3 +585,57 @@ a {
 .auth-form {
     margin-top: 22px;
 }
+
+.password-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.password-wrap input {
+    flex: 1;
+}
+
+.toggle-password {
+    padding: 10px;
+    border: 0;
+    background-color: white;
+    color: #c69b5b;
+    cursor: pointer;
+}
+
+.form-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3px 0 20px;
+    font-size: 10px;
+}
+
+.form-between a,
+.auth-switch a {
+    color: #c69b5b;
+    font-weight: bold;
+}
+
+.check-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.check-label input {
+    width: auto;
+    margin: 0;
+}
+
+.full-btn {
+    width: 100%;
+}
+
+.auth-switch {
+    margin-top: 18px;
+    color: #77736d;
+    font-size: 11px;
+    text-align: center;
+}
